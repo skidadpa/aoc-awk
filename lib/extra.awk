@@ -181,3 +181,16 @@ function move(from, dir,   coords) {
     }
 }
 
+##
+# @brief Repeat a string multiple times
+#
+# @param str
+# @param count
+#
+function str_repeat(str, count,   s) {
+    s = ""
+    while (count-- > 0) {
+        s = s str
+    }
+    return s
+}
